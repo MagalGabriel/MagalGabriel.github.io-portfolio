@@ -107,3 +107,8 @@ a{
   align-self: flex-end;
 
 }
+
+#titulo{
+  text-align: center;
+  font-size: 50px;
+}
